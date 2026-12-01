@@ -18,7 +18,7 @@ cp packaging/icon.png "$STAGE_DIR/"
 cp README.md "$STAGE_DIR/"
 cp LICENSE "$STAGE_DIR/"
 
-rm -f "$OUT_ZIP" dist/l0v3ris-TrueShotXP-*.zip
+rm -f "$OUT_ZIP" dist/MsInputMods-TrueShotXP-*.zip
 (cd "$STAGE_DIR" && zip -r "../MsInputMods-TrueShotXP-${VERSION}.zip" .)
 
 echo ""
