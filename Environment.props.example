@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <ValheimInstallDir>/path/to/Steam/steamapps/common/Valheim</ValheimInstallDir>
+    <GaleProfileDir>/path/to/gale/valheim/profiles/Default</GaleProfileDir>
+    <BepInExDir>$(GaleProfileDir)/BepInEx</BepInExDir>
+    <DeployOutputDir>$(BepInExDir)/plugins/MsInputMods-TrueShotXP</DeployOutputDir>
+  </PropertyGroup>
+</Project>

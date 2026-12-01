@@ -1,0 +1,10 @@
+{
+  "name": "TrueShotXP",
+  "version_number": "0.1.0",
+  "website_url": "",
+  "description": "Rewards harder bow shots with dynamic XP scaling for shot distance, moving targets, and kiting/mounted archery, with smart boat physics and server config sync.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360",
+    "shudnal-ConditionalConfigSync-1.0.11"
+  ]
+}

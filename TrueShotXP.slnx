@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TrueShotXP.Core/TrueShotXP.Core.csproj" />
+    <Project Path="src/TrueShotXP/TrueShotXP.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TrueShotXP.Tests/TrueShotXP.Tests.csproj" />
+  </Folder>
+</Solution>
