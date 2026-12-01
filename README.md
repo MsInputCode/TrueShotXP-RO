@@ -1,6 +1,6 @@
 # TrueShotXP
 
-Makes Valheim's **Bows** skill XP reward shot difficulty instead of point-blank spam. Harder shots—longer range, moving targets, and kiting or mounted archery—award higher XP, with server-enforced configuration sync.
+I made an amazing shot on a running deer from a distance, and I thought to myself, "it sucks that my best bow shot ever counts the same as if I shot it while it was standing still right in front of me..." So this makes Valheim's **Bows** skill XP reward shot difficulty instead of point-blank spam. Harder shots—longer range, moving targets, and kiting or mounted archery—award higher XP, with server-enforced configuration sync.
 
 ## What Changes
 
